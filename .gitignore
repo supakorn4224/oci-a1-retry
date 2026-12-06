@@ -1,0 +1,24 @@
+# OCI credentials and keys — never commit these
+.oci/
+*.pem
+*.key
+id_ed25519
+id_ed25519.pub
+
+# Logs
+*.log
+oci-arm-retry.log
+
+# OS / editor noise
+.DS_Store
+*.swp
+
+
+
+
+
+
+
+
+
+
